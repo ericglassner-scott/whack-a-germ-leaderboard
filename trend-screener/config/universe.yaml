@@ -1,0 +1,82 @@
+# Universe: every stock gets a sector (for within-sector ranking) and one or
+# more themes (cross-sector trends). Sector ETFs are the sector benchmark.
+benchmark: SPY
+
+sectors:
+  Technology:             XLK
+  Communication Services: XLC
+  Health Care:            XLV
+  Industrials:            XLI
+  Utilities:              XLU
+  Energy:                 XLE
+  Consumer Discretionary: XLY
+  Financials:             XLF
+  Materials:              XLB
+
+themes:
+  AI Compute & Semis:
+    description: GPUs, accelerators, networking and chip equipment for AI data centers
+    tickers: [NVDA, AMD, AVGO, MRVL, TSM, ANET, SMCI, MU, ASML]
+  AI Software & Platforms:
+    description: Software companies monetizing AI
+    tickers: [MSFT, GOOGL, META, PLTR, NOW, CRM, SNOW]
+  Power & Grid:
+    description: Electricity demand from data centers, grid buildout, nuclear
+    tickers: [VST, CEG, NRG, GEV, ETN, PWR, CCJ, OKLO]
+  GLP-1 & Obesity:
+    description: Weight-loss drugs and their supply chain
+    tickers: [LLY, NVO, VKTX]
+  Cybersecurity:
+    description: Security platforms
+    tickers: [CRWD, PANW, ZS, FTNT, NET]
+  Defense & Space Tech:
+    description: Defense primes and new-space / drone players
+    tickers: [LMT, RTX, NOC, RKLB, AVAV, KTOS]
+  Bitcoin & Digital Assets:
+    description: Crypto exchanges, miners and treasury companies
+    tickers: [COIN, MSTR, HOOD, MARA]
+
+# Sector for each ticker (a ticker may appear in several themes).
+tickers:
+  NVDA: Technology
+  AMD: Technology
+  AVGO: Technology
+  MRVL: Technology
+  TSM: Technology
+  ANET: Technology
+  SMCI: Technology
+  MU: Technology
+  ASML: Technology
+  MSFT: Technology
+  GOOGL: Communication Services
+  META: Communication Services
+  PLTR: Technology
+  NOW: Technology
+  CRM: Technology
+  SNOW: Technology
+  VST: Utilities
+  CEG: Utilities
+  NRG: Utilities
+  GEV: Industrials
+  ETN: Industrials
+  PWR: Industrials
+  CCJ: Energy
+  OKLO: Utilities
+  LLY: Health Care
+  NVO: Health Care
+  VKTX: Health Care
+  CRWD: Technology
+  PANW: Technology
+  ZS: Technology
+  FTNT: Technology
+  NET: Technology
+  LMT: Industrials
+  RTX: Industrials
+  NOC: Industrials
+  RKLB: Industrials
+  AVAV: Industrials
+  KTOS: Industrials
+  COIN: Financials
+  MSTR: Technology
+  HOOD: Financials
+  MARA: Financials
